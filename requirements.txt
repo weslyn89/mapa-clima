@@ -1,0 +1,5 @@
+streamlit>=1.33
+folium>=0.16
+streamlit-folium>=0.20
+requests>=2.31
+shapely>=2.0
